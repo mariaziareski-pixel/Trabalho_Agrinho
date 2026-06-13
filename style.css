@@ -1,0 +1,271 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Comic Sans MS', 'Chalkboard SE', 'Ubuntu', sans-serif;
+}
+
+body {
+    background-color: #C4DCAC; /* Fundo verde alface suave */
+    background-image: radial-gradient(#a3c485 15%, transparent 15%),
+                      radial-gradient(#a3c485 15%, transparent 15%);
+    background-size: 24px 24px;
+    background-position: 0 0, 12px 12px;
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #143D37;
+}
+
+/* Janela Principal (Estilo Navegador Clássico) */
+.window-container {
+    background-color: #FFFDF3; /* Creme suave */
+    width: 100%;
+    max-width: 900px;
+    border: 3px solid #767459;
+    border-radius: 16px;
+    box-shadow: 7px 7px 0px #767459;
+    overflow: hidden;
+}
+
+/* Barra de Cima do Navegador */
+.browser-header {
+    background-color: #6ED5B6; /* Tom menta */
+    border-bottom: 3px solid #767459;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(255,255,255,0.15) 10px, rgba(255,255,255,0.15) 20px);
+}
+
+.browser-dots {
+    display: flex;
+    gap: 6px;
+}
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid #767459;
+    display: inline-block;
+}
+.dot.close { background-color: #B86238; }
+.dot.minimize { background-color: #BF7E43; }
+.dot.expand { background-color: #C4DCAC; }
+
+.address-bar {
+    background-color: #FFFFFF;
+    border: 2px solid #767459;
+    border-radius: 20px;
+    padding: 4px 15px;
+    font-size: 10pt;
+    color: #767459;
+    flex-grow: 1;
+    font-family: monospace;
+}
+
+/* Abas */
+.tabs-container {
+    display: flex;
+    background-color: #E6E2CD;
+    border-bottom: 3px solid #767459;
+    padding-top: 6px;
+    padding-left: 15px;
+    gap: 5px;
+}
+.tab {
+    background-color: #D3CDB3;
+    border: 2px solid #767459;
+    border-bottom: none;
+    border-radius: 8px 8px 0 0;
+    padding: 6px 16px;
+    font-size: 10pt;
+    font-weight: bold;
+    color: #767459;
+}
+.tab.active {
+    background-color: #FFFDF3;
+    color: #143D37;
+    border-bottom: 2px solid #FFFDF3;
+    margin-bottom: -3px;
+    z-index: 2;
+}
+
+/* Área interna do conteúdo */
+.main-content {
+    padding: 30px;
+}
+
+/* Banner de Título */
+.page-title-box {
+    background-color: #BF7E43; /* Laranja queimado quente */
+    border: 3px dashed #FFFDF3;
+    outline: 3px solid #BF7E43;
+    border-radius: 12px;
+    padding: 22px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-bottom: 30px;
+    box-shadow: 0px 4px 0px rgba(0,0,0,0.1);
+}
+.page-title-box h1 {
+    font-size: 18pt;
+    text-shadow: 2px 2px 0px #143D37;
+    margin-bottom: 6px;
+}
+.page-title-box .subtitle {
+    font-size: 11pt;
+    opacity: 0.95;
+    font-style: italic;
+}
+
+/* Blocos de Seções */
+.section-block {
+    margin-bottom: 30px;
+}
+.separator-top {
+    border-top: 3px dashed #C4DCAC;
+    padding-top: 25px;
+}
+
+/* Grid Layout Seguro */
+.grid-layout {
+    display: table;
+    width: 100%;
+}
+.text-side {
+    display: table-cell;
+    width: 55%;
+    vertical-align: top;
+    padding-right: 20px;
+}
+.links-side {
+    display: table-cell;
+    width: 45%;
+    vertical-align: top;
+    background-color: #F0EAD2;
+    border: 3px solid #767459;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 4px 4px 0px #767459;
+}
+.video-side {
+    display: table-cell;
+    width: 45%;
+    vertical-align: top;
+}
+
+/* Escrita Estilo 15 anos / Mais Profunda */
+.teen-text {
+    font-size: 11pt;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    text-align: justify;
+    color: #143D37;
+}
+
+/* Badges de Tópicos */
+.badge {
+    display: inline-block;
+    background-color: #4AA294;
+    color: white;
+    font-weight: bold;
+    padding: 5px 14px;
+    border-radius: 8px;
+    border: 2px solid #767459;
+    margin-bottom: 15px;
+    font-size: 10pt;
+    box-shadow: 2px 2px 0px #767459;
+}
+.badge.text-orange {
+    background-color: #B86238;
+}
+
+/* Lista de Links Reais */
+.links-side h3 {
+    font-size: 11pt;
+    margin-bottom: 12px;
+    color: #B86238;
+    border-bottom: 2px dotted #767459;
+    padding-bottom: 4px;
+}
+.pixel-list {
+    list-style: none;
+}
+.pixel-list li {
+    margin-bottom: 12px;
+    font-size: 10.5pt;
+    display: flex;
+    align-items: center;
+}
+.pixel-list a {
+    color: #21736A;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 8px;
+}
+.pixel-list a:hover {
+    text-decoration: underline;
+    color: #B86238;
+}
+
+/* Vídeo */
+.video-wrapper iframe {
+    width: 100%;
+    height: 200px;
+    border: 3px solid #767459;
+    border-radius: 12px;
+    box-shadow: 4px 4px 0px #767459;
+}
+
+/* Player de Áudio Estilizado */
+.status-bar-player {
+    background-color: #21736A;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 2px solid #143D37;
+    margin: 25px 0;
+    font-size: 9.5pt;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Caixa Especial para a Redação */
+.paper-style {
+    background-color: #FFFFFF;
+    border: 2px solid #767459;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+}
+.essay-box h2 {
+    font-size: 13pt;
+    color: #B86238;
+    margin-bottom: 15px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.essay-paragraph {
+    font-size: 11pt;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    text-align: justify;
+    color: #333333;
+    text-indent: 30px; /* Recuo de parágrafo escolar */
+}
+
+/* Rodapé */
+.inner-footer {
+    text-align: center;
+    margin-top: 35px;
+    padding-top: 15px;
+    border-top: 2px dotted #767459;
+    font-size: 9pt;
+    color: #767459;
+}
